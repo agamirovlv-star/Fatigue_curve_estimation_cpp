@@ -1,0 +1,42 @@
+===== WEIGHTS =====
+Weight[0] = 1532.88
+Weight[1] = 1027.89
+Weight[2] = 505.848
+Weight[3] = 185.5
+Weight[4] = 145.727
+
+========================================
+NONLINEAR LEAST SQUARES - Eigen LM
+========================================
+Model: N = (log10(C)-log10(σ-σ_inf))/m
+
+Optimization status: Relative function tolerance achieved
+Iterations: 10
+
+Final parameters:
+sigma_inf = 174.84 MPa
+C = 2.4805e+03
+m = 0.2651
+Q (reduced chi-square) = 0.0006626
+
+Covariance matrix:
+      [sigma_inf    log10(C)    m]
+Row1   4.602676e-02  5.809389e-04  1.529870e-04
+Row2   5.809389e-04  8.200888e-06  2.099372e-06
+Row3   1.529870e-04  2.099372e-06  5.416906e-07
+
+Standard errors:
+se(sigma_inf) = 2.145385e-01
+se(log10(C))  = 2.863719e-03
+se(m)         = 7.359963e-04
+
+========================================
+
+Comparison:
+i	σ(MPa)		N_exp		N_calc		Residual
+------------------------------------------------------------------------------
+1	330.0		4.530724	4.541250	1.052611e-02
+2	285.0		5.134938	5.102439	-3.249884e-02
+3	254.0		5.619119	5.643869	2.474989e-02
+4	228.0		6.243595	6.296221	5.262572e-02
+5	210.0		7.007919	6.973527	-3.439109e-02
